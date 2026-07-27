@@ -6,6 +6,8 @@ deux plateformes ; elles doivent être recalibrées après le jalon 0.
 
 Produit : **Vatilo — Assistant de conduite**
 
+Organisation éditrice : **liqwee.fr**
+
 Statut du nom : adopté, validation juridique approfondie à terminer avant la bêta
 
 ## Principes de pilotage
