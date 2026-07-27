@@ -4,6 +4,8 @@ Statut : proposition initiale
 
 Produit : **Vatilo — Assistant de conduite**
 
+Organisation éditrice : **liqwee.fr**
+
 Portée : MVP iOS 17+ et Android 8+
 
 Principe : local, hors ligne pendant la conduite, silencieux par défaut
@@ -158,10 +160,9 @@ Le nom affiché par les deux applications est `Vatilo`. Les nouveaux modules,
 schémas, artefacts et jeux de données utilisent `vatilo` comme identifiant
 technique ; ils ne reprennent pas les anciens noms de travail.
 
-Les identifiants de plateforme suivent les formes
-`com.<organisation>.vatilo` pour iOS et Android. Le domaine inversé de
-l'organisation doit être confirmé avant la création des cibles de production ;
-aucun placeholder n'est admis dans un build distribué.
+Le Bundle ID iOS et le namespace Android de base sont
+`fr.liqwee.vatilo`, construits à partir du domaine inversé de `liqwee.fr`. Les
+extensions et modules distribués conservent le préfixe `fr.liqwee.vatilo`.
 
 ## 5. Composants
 

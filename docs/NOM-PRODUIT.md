@@ -4,6 +4,8 @@ Statut : nom adopté pour le produit
 
 Décision : 27 juillet 2026
 
+Organisation éditrice : **liqwee.fr**
+
 ## Identité retenue
 
 ```text
@@ -83,16 +85,16 @@ Les nouveaux modules utilisent `vatilo` comme identifiant stable :
 
 | Usage | Convention |
 |---|---|
+| Organisation éditrice | `liqwee.fr` |
 | Nom du projet | `vatilo` |
 | Nom affiché iOS et Android | `Vatilo` |
-| Bundle ID iOS | `com.<organisation>.vatilo` |
-| Namespace Android | `com.<organisation>.vatilo` |
+| Bundle ID iOS | `fr.liqwee.vatilo` |
+| Namespace Android | `fr.liqwee.vatilo` |
 | Schéma d'URL éventuel | `vatilo://` |
 | Préfixe de fichiers de données | `vatilo-` |
 
-Le segment `<organisation>` doit être remplacé par le domaine inversé réellement
-contrôlé par l'éditeur. Aucun bundle ID définitif ne doit être publié avec ce
-placeholder.
+Le préfixe `fr.liqwee` est le domaine inversé de `liqwee.fr`. Toute déclinaison
+future (`fr.liqwee.vatilo.widget`, par exemple) conserve ce préfixe.
 
 ## Actions avant la bêta publique
 

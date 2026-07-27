@@ -2,6 +2,8 @@
 
 **Vatilo — Assistant de conduite**
 
+Organisation éditrice : **liqwee.fr**
+
 Vatilo est un assistant de conduite local, silencieux par défaut et respectueux
 de la vie privée. Il aide le conducteur à respecter les limitations à l'approche
 de zones de vigilance. Il ne doit ni se présenter ni fonctionner comme un
@@ -27,6 +29,8 @@ avertisseur de radars.
    la licence, la fraîcheur et la qualité sont validées.
 6. **Vatilo** est le nom du produit ; **Assistant de conduite** est son
    descripteur public.
+7. **liqwee.fr** est l'organisation éditrice ; son domaine inversé `fr.liqwee`
+   préfixe les identifiants des applications.
 
 ## Prochaine décision
 
